@@ -1,0 +1,7 @@
+{
+    "require": {
+        "doctrine/orm": "^3.6",
+        "symfony/framework-bundle": "^8.1",
+        "symfony/webapp-pack": "^1.4"
+    }
+}
